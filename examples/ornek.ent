@@ -1,0 +1,18 @@
+// Entobi – Geany renklendirme ve tamamlama denemesi
+sabit KDV_ORANI = 20
+değişken sonuç = 0
+
+yaz("Merhaba Entobi!")
+
+eğer sonuç == 0 ise
+    yaz("Başlangıç")
+yoksa
+    yaz("Devam")
+son
+
+fonksiyon topla(a: tam, b: tam) -> tam
+    döndür a + b
+son
+
+değişken toplam = topla(10, 20)
+yaz("Toplam: {toplam}")

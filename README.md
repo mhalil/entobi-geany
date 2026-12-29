@@ -16,6 +16,7 @@ Paket iki katmanlıdır:
 - Build menüsünde Entobi denetleme ve çalıştırma komutları.
 - LSP Client üzerinden otomatik tamamlama, hover, imza yardımı, tanılama ve kod eylemleri gibi gelişmiş özellikler.
 
+![01](img/01.png)
 ## Gereksinimler
 
 - Geany.
@@ -96,6 +97,8 @@ Kurulum tekrar çalıştırıldığında aynı Entobi bölümlerini çoğaltmaz.
 
 Geany'nin standart kelime tamamlama özelliği dosyadaki sözcükler ve lexer anahtar kelimeleri üzerinden çalışır.
 
+![02](img/02.png)
+
 Otomatik tamamlama etkin değilse:
 
 **Edit → Preferences → Editor → Completions**
@@ -115,17 +118,31 @@ Entobi dil sunucusu `entobi sunucu` komutuyla başlatılır ve standart giriş/�
 Geany LSP Client üzerinden sunucunun desteklediği özellikler kullanılabilir:
 
 - Otomatik kod tamamlama
+![02](img/02.png)
+
 - Hover (imleç üzerindeki sembol hakkında bilgi)
+
+  ![03](img/03.png)
+
 - Fonksiyon imzası yardımı
 - Tanılama ve hata bildirimleri
 - Tanıma gitme
+  ![04](img/04.png)
+
 - Referans bulma
+-   ![05](img/05.png "05")
+
 - Sembol yeniden adlandırma
 - Belge sembolleri
 - Kod biçimlendirme
 - Kod eylemleri ve hızlı düzeltmeler
+  ![06](img/06.png)
+![07](img/07.png)
+![08](img/08.png)
+![09](img/09.png)
 
 Bu özelliklerin kullanılabilirliği Entobi dil sunucusunun desteklediği LSP yeteneklerine bağlıdır.
+
 
 ### LSP bağlantısını doğrulama
 
