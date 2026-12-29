@@ -212,7 +212,7 @@ Set-Content -Path $Ext -Value $ExtText.TrimEnd() -Encoding UTF8
 
 # Snippets yapılandırması
 $Snip = Join-Path $Cfg 'snippets.conf'
-$SnippetContent = Get-Content (Join-Path $Root 'snippets.conf') |
+$SnippetContent = Get-Content (Join-Path $Root 'snippets.conf') -Encoding UTF8 |
     Select-Object -Skip 3
 
 Update-IniSection `
