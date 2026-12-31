@@ -17,6 +17,7 @@ Paket iki katmanlıdır:
 - LSP Client üzerinden otomatik tamamlama, hover, imza yardımı, tanılama ve kod eylemleri gibi gelişmiş özellikler.
 
 ![01](img/01.png)
+
 ## Gereksinimler
 
 - Geany.
@@ -118,6 +119,7 @@ Entobi dil sunucusu `entobi sunucu` komutuyla başlatılır ve standart giriş/�
 Geany LSP Client üzerinden sunucunun desteklediği özellikler kullanılabilir:
 
 - Otomatik kod tamamlama
+
 ![02](img/02.png)
 
 - Hover (imleç üzerindeki sembol hakkında bilgi)
