@@ -122,28 +122,51 @@ Geany LSP Client üzerinden sunucunun desteklediği özellikler kullanılabilir:
 
 - Hover (imleç üzerindeki sembol hakkında bilgi)
 
-  ![03](img/03.png)
+![03](img/03.png)
+
+- Tanılama ve hata bildirimleri
+
+![06](img/06.png)
 
 - Fonksiyon imzası yardımı
-- Tanılama ve hata bildirimleri
-- Tanıma gitme
-  ![04](img/04.png)
 
-- Referans bulma
--   ![05](img/05.png "05")
-
-- Sembol yeniden adlandırma
-- Belge sembolleri
-- Kod biçimlendirme
-- Kod eylemleri ve hızlı düzeltmeler
-  ![06](img/06.png)
-
-  
 ![07](img/07.png)
+
+- Kod eylemleri ve hızlı düzeltmeler
 
 ![08](img/08.png)
 
+Düzeltilmiş sonuç;
+
 ![09](img/09.png)
+
+- Tanıma gitme
+  
+![04](img/04.png)
+
+- Referans bulma
+
+![05](img/05.png)
+
+- Sembol yeniden adlandırma
+
+![10](img/10.png)
+  
+- Belge sembolleri
+- Kod biçimlendirme
+
+  Bozuk girintili kod yapısı;
+
+![11](img/11.png)
+
+Bozuk girinti bloğu (kod formatı) `Araçlar > LSP Client > Format Code` menü yolu ile otomatik olarak düzeltiliyor.
+
+![12](img/12.png)
+
+Girintileri Otomatik Düzeltilmiş Kod Bloğu;
+
+![13](img/13.png)
+
 
 Bu özelliklerin kullanılabilirliği Entobi dil sunucusunun desteklediği LSP yeteneklerine bağlıdır.
 
