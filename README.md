@@ -137,8 +137,12 @@ Geany LSP Client üzerinden sunucunun desteklediği özellikler kullanılabilir:
 - Kod biçimlendirme
 - Kod eylemleri ve hızlı düzeltmeler
   ![06](img/06.png)
+
+  
 ![07](img/07.png)
+
 ![08](img/08.png)
+
 ![09](img/09.png)
 
 Bu özelliklerin kullanılabilirliği Entobi dil sunucusunun desteklediği LSP yeteneklerine bağlıdır.
